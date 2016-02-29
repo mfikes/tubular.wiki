@@ -17,6 +17,6 @@ Run the Tubular REPL in Cursive and issue these forms
 
 You should then see the `cljs.user=>` prompt from Planck in Cursive's REPL window.
 
-You can now use Cursive to evaluate forms in Planck.
+You can now use Cursive to evaluate forms in Planck. For example, try `*clojurescript-version*`.
 
 When you'd like to quit, type `:cljs/quit` in the REPL and you'll be brought back to the Clojure REPL.
