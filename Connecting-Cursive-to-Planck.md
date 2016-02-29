@@ -19,4 +19,6 @@ You should then see the `cljs.user=>` prompt from Planck in Cursive's REPL windo
 
 You can now use Cursive to evaluate forms in Planck. For example, try `*clojurescript-version*`.
 
+> Note: Sometimes multi-line forms will result in a hang. This defect is captured [here](https://github.com/mfikes/tubular/issues/1).
+
 When you'd like to quit, type `:cljs/quit` in the REPL and you'll be brought back to the Clojure REPL.
